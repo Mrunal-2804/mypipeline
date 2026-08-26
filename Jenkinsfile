@@ -4,7 +4,7 @@ pipeline {
     stages {
         stage('Docker Build') {
             steps {
-                echo 'in branch main'
+                echo "Building branch: ${env.BRANCH_NAME}"
                 echo 'Checking Docker version'
                 sh 'docker --version'
 
